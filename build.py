@@ -31,8 +31,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-SITE_URL = "https://zeeshanwazirkhan.github.io/nestnook"  # project Pages site (owner + repo path)
-BASE_PATH = ""                        # "" for root site, "/nestnook" for project site
+SITE_URL = "https://zeeshanwazirkhan.github.io"  # bare origin; BASE_PATH carries the /nestnook prefix
+BASE_PATH = "/nestnook"                   # "" for root site, "/nestnook" for project site
 YEAR = datetime.date.today().year
 
 # ---------------------------------------------------------------------------
@@ -333,6 +333,17 @@ class Builder:
     def href(self, path):
         return self.base + path
 
+    def rewrite_links(self, html):
+        # Prefix root-absolute href/src in authored body content with the
+        # base path, so a project site under /nestnook/ links correctly.
+        # Links the builder already prefixed, anchors and protocol-relative
+        # URLs are left alone.
+        if not self.base:
+            return html
+        prefix = re.escape(self.base.lstrip('/'))
+        return re.sub(r'(href|src)="/(?!/|' + prefix + r'/)',
+                      r'\1="' + self.base + '/', html)
+
     def og_tags(self, og_type, title, description, url, image=None, published=None):
         tags = [
             f'  <meta property="og:type" content="{og_type}">',
@@ -373,6 +384,9 @@ class Builder:
         og = self.og_tags(og_type, title, description,
                           self.abs_url(path), image=og_image, published=published)
         ld = self.json_ld(json_ld_data) if json_ld_data else ""
+        # Authored body content may carry root-absolute links (/contact/);
+        # prefix them with the base path so they work on a project site.
+        main_html = self.rewrite_links(main_html)
         # Non-indexable pages (404, not-yet-live article previews) must not
         # be indexed and must not canonicalise themselves.
         if indexable:
