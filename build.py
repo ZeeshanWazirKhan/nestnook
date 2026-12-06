@@ -31,7 +31,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-SITE_URL = "https://OWNER.github.io"  # <-- replace OWNER before deploy
+SITE_URL = "https://zeeshanwazirkhan.github.io/nestnook"  # project Pages site (owner + repo path)
 BASE_PATH = ""                        # "" for root site, "/nestnook" for project site
 YEAR = datetime.date.today().year
 
