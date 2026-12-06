@@ -48,10 +48,8 @@ frameworks, no generic themes, no JavaScript libraries.
    Pages render without a hero image — and warn in the QA report — until
    the files exist. Do not ship with placeholder or stock images that
    pretend to be real rooms.
-3. **Real contact email.** The Contact page shows `hello@nestnook.example`,
-   which is a placeholder that reaches nobody. Replace it with the real
-   address (in `content/pages/contact.html` and in the privacy policy)
-   before launch.
+3. **Real contact email.** Done 6 Dec 2026: the Contact page now shows
+   `zeerockyaa@gmail.com` (set in `content/pages/contact.html`).
 4. **Production origin.** `build.py` uses `SITE_URL = "https://OWNER.github.io"`.
    Replace `OWNER` with the real GitHub account (or pass
    `--site-url https://yourname.github.io`). All canonicals, Open Graph
