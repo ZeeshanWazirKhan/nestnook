@@ -13,13 +13,19 @@
   <meta property="og:locale" content="en_GB">
   <script type="application/ld+json">
 {
-  "@type": "WebPage",
-  "name": "Privacy Policy",
-  "url": "https://zeeshanwazirkhan.github.io/nestnook/privacy-policy/",
-  "inLanguage": "en-GB"
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": "Privacy Policy",
+      "url": "https://zeeshanwazirkhan.github.io/nestnook/privacy-policy/",
+      "inLanguage": "en-GB"
+    }
+  ]
 }
   </script>
   <link rel="icon" href="/nestnook/assets/icons/favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="/nestnook/assets/css/main.css">
 </head>
 <body class="info-page-privacy-policy">
@@ -54,7 +60,7 @@
 <p><strong>Almost nothing.</strong> NestNook does not use analytics tools, advertising scripts, tracking pixels or a contact form at launch. The site sets no cookies of its own.</p>
 <p>If you email NestNook, your email address and the contents of your message are received and kept only for as long as needed to reply and, where relevant, to act on a correction or suggestion. Emails are not shared, sold or added to any list.</p>
 <h2>Hosting</h2>
-<p>This site is hosted on GitHub Pages. GitHub, as the hosting provider, may collect technical information such as IP addresses in server logs when pages are requested. That processing is governed by GitHub's own privacy statement, not by this policy.</p>
+<p>This site is hosted on GitHub Pages. GitHub, as the hosting provider, may collect technical information such as IP addresses in server logs when pages are requested. That processing is governed by <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s General Privacy Statement</a>, not by this policy.</p>
 <h2>Links to other sites</h2>
 <p>Articles sometimes link to external sources, such as manufacturers' instructions or official guidance. Those sites have their own privacy policies; NestNook is not responsible for them.</p>
 <h2>Your rights</h2>
@@ -85,6 +91,6 @@
       <p class="footer-copy">© 2026 NestNook. All content is original editorial guidance; see the <a href="/nestnook/editorial-policy/">Editorial Policy</a> for how it is made.</p>
     </div>
   </footer>
-  <script src="/nestnook/assets/js/navigation.js" defer></script>
+  <script src="/nestnook/assets/js/navigation.js" defer onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>

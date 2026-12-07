@@ -13,13 +13,19 @@
   <meta property="og:locale" content="en_GB">
   <script type="application/ld+json">
 {
-  "@type": "WebPage",
-  "name": "About NestNook",
-  "url": "https://zeeshanwazirkhan.github.io/nestnook/about/",
-  "inLanguage": "en-GB"
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": "About NestNook",
+      "url": "https://zeeshanwazirkhan.github.io/nestnook/about/",
+      "inLanguage": "en-GB"
+    }
+  ]
 }
   </script>
   <link rel="icon" href="/nestnook/assets/icons/favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="/nestnook/assets/css/main.css">
 </head>
 <body class="info-page-about">
@@ -55,6 +61,7 @@
 <h2>How the guides are made</h2>
 <p>Every article is a researched editorial guide. It starts from a real reader problem — a narrow living room, a rented flat that cannot be drilled, a bedroom that feels cold — and works through practical steps: what to measure, what to check, what it might cost, and what to avoid. Where a guide mentions a product, a material or a measurement, the information is checked against a current source at writing time. Where something cannot be verified, it is left out rather than guessed.</p>
 <p>Articles are published under the NestNook name. There is no single named author yet, and no article claims personal testing, professional qualifications or experience that does not exist. If that changes, this page will say so.</p>
+<p>NestNook publishes researched guides that explain what to measure, what to check and what to avoid. Read our <a href="/nestnook/editorial-policy/">editorial policy</a> for how we check and correct articles.</p>
 <h2>What NestNook is not</h2>
 <p>NestNook is not a shop, a review site or a renovation service. It does not sell products, take payment for recommendations, or run advertising at launch. It does not publish before-and-after transformations, customer reviews or expert endorsements that have not happened.</p>
 <p>The site is new. It has no long history, no awards and no traffic record to quote — and this page will not invent one.</p>
@@ -83,6 +90,6 @@
       <p class="footer-copy">© 2026 NestNook. All content is original editorial guidance; see the <a href="/nestnook/editorial-policy/">Editorial Policy</a> for how it is made.</p>
     </div>
   </footer>
-  <script src="/nestnook/assets/js/navigation.js" defer></script>
+  <script src="/nestnook/assets/js/navigation.js" defer onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>
