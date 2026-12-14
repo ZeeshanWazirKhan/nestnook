@@ -378,6 +378,7 @@ time { font-variant-numeric: tabular-nums; }
 }
 .share-block p { margin-bottom: var(--space-2); }
 .share-block p:last-child { margin-bottom: 0; }
+.share-block a { overflow-wrap: anywhere; word-break: break-all; }
 .related-articles { margin-top: var(--space-7); }
 .related-articles h2 { margin-bottom: var(--space-4); }
 
