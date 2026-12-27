@@ -509,3 +509,20 @@ border-radius:999px;background:#fff;text-decoration:none;font-weight:600;font-si
 @media(max-width:767px){.footer-grid{grid-template-columns:1fr}.hero-inner{padding:1.4rem}table{min-width:340px}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 @media print{aside.side,.topstrip{display:none}.article-grid{grid-template-columns:1fr}}
+
+/* --- 27 Dec 2026 screenshot-QA fixes: compact header, filled article gutter --- */
+.header-inner{flex-wrap:nowrap;gap:1rem;padding-block:.55rem}
+.wordmark{font-size:1.55rem;white-space:nowrap;line-height:1}
+.main-nav{flex-wrap:nowrap;gap:.1rem}
+.main-nav a{white-space:nowrap;font-size:.93rem;padding:.5rem .55rem}
+.article-grid{grid-template-columns:minmax(0,1fr) 320px;gap:2.2rem}
+.article{max-width:none;width:100%}
+aside.side{top:84px;margin-top:0}
+@media(max-width:980px){.main-nav a{font-size:.86rem;padding:.45rem .4rem}.wordmark{font-size:1.4rem}}
+@media(max-width:767px){
+ .header-inner{flex-wrap:wrap}
+ .main-nav{flex-wrap:wrap}
+ .js .main-nav{flex-direction:column}
+ .js .main-nav a{white-space:normal}
+ .article-grid{grid-template-columns:1fr}
+}
